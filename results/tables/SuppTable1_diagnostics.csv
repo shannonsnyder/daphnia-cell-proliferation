@@ -1,0 +1,3 @@
+Model,Max_Rhat,Min_ESS_Bulk,Min_ESS_Tail,N_Divergent,N_Parameters
+DAPI,1.0015,5121,9793,0,8
+EDU,1.001,5254,10557,0,8

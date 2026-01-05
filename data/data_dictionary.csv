@@ -1,0 +1,15 @@
+﻿Treatment,"exposure of fish media (treated) or artificail lake media (control).  Daphnia were exposed from 0-24, 24-48, 48-72 hrs ( variable = exposure_time)"
+Sample,first digit sample number C or T stands for treatment or control
+spine,spine type tail or head
+exposure_time,time from 0 hrs at birth that the edu exposure ended
+image date ,date from when the microscope image was taken
+EDU_hist_ position,histogram postion from which the edu error dots were counted
+num_EDU_at_hist,number of edu error dots at the histogram position
+num_edu,computer generated number of edu dots 
+Intensity_EDU,light intensity at each edu histogram position
+dapi_hist_position,histogram postion from which the Dapi error dots were counted
+num_DAPI_at_hist,number of Dapi error dots at the histogram position
+num_Dapi,computer generated number of Dapi dots 
+Intensity_DAPI,light intensity at each dapi histogram position
+volume ,volume of the indivdual spine by surface area
+Image_name ,file name of each image
